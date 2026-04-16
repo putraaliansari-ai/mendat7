@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kraton Yogyakarta</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f0f8ff;
+        }
+
+        /* HEADER */
+        header {
+            background: #0d47a1;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* NAV */
+        nav {
+            background: #1565c0;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* HERO */
+        .hero {
+            background: url('https://upload.wikimedia.org/wikipedia/commons/1/1c/Keraton_Yogyakarta.jpg') no-repeat center;
+            background-size: cover;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 30px;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        /* CONTENT */
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+
+        .gallery {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .gallery img {
+            width: 32%;
+            border-radius: 10px;
+        }
+
+        /* BUTTON */
+        .btn {
+            background: #1976d2;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #0d47a1;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Kraton Yogyakarta</h1>
+    <p>Pusat Budaya dan Sejarah Jawa</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="#">Sejarah</a>
+    <a href="#">Galeri</a>
+    <a href="#">Kontak</a>
+</nav>
+
+<div class="hero">
+    <h2>Selamat Datang di Kraton</h2>
+</div>
+
+<div class="container">
+
+    <!-- DESKRIPSI -->
+    <div class="card">
+        <h2>Tentang Kraton</h2>
+        <p>
+            Kraton Yogyakarta adalah istana resmi Kesultanan Yogyakarta yang menjadi pusat budaya Jawa.
+            Tempat ini menyimpan berbagai sejarah, tradisi, dan nilai budaya yang masih dijaga hingga sekarang.
+        </p>
+    </div>
+
+    <!-- SEJARAH -->
+    <div class="card">
+        <h2>Sejarah Singkat</h2>
+        <p>
+            Kraton didirikan oleh Sultan Hamengkubuwono I pada tahun 1755 setelah Perjanjian Giyanti.
+            Hingga saat ini, Kraton masih menjadi tempat tinggal Sultan dan keluarga kerajaan.
+        </p>
+    </div>
+
+    <!-- GALERI -->
+    <div class="card">
+        <h2>Galeri Kraton</h2>
+        <div class="gallery">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Keraton_Yogyakarta.jpg">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Yogyakarta_Palace.jpg">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Kraton_Yogyakarta_2.jpg">
+        </div>
+    </div>
+
+    <!-- BUTTON -->
+    <div class="card">
+        <h2>Kunjungi Sekarang</h2>
+        <button class="btn" onclick="alert('Selamat menikmati wisata Kraton!')">
+            Jelajahi Kraton
+        </button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Kraton Yogyakarta</p>
+</footer>
+
+</body>
+</html>

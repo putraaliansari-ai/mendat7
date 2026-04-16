@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candi Prambanan</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eef5fb;
+        }
+
+        /* HEADER */
+        header {
+            background: #0d47a1;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* NAV */
+        nav {
+            background: #1565c0;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* HERO */
+        .hero {
+            background: url('https://upload.wikimedia.org/wikipedia/commons/9/9f/Candi_Prambanan_Yogyakarta.jpg') no-repeat center;
+            background-size: cover;
+            height: 350px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 35px;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        /* CONTENT */
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* BUTTON */
+        .btn {
+            background: #1565c0;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #0d47a1;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Candi Prambanan</h1>
+    <p>Keajaiban Candi Hindu Terbesar di Indonesia</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="#">Sejarah</a>
+    <a href="#">Galeri</a>
+    <a href="#">Lokasi</a>
+</nav>
+
+<div class="hero">
+    <h2>Explore Prambanan</h2>
+</div>
+
+<div class="container">
+
+    <!-- DESKRIPSI -->
+    <div class="card">
+        <h2>Tentang Candi Prambanan</h2>
+        <p>
+            Candi Prambanan adalah kompleks candi Hindu terbesar di Indonesia yang dibangun pada abad ke-9.
+            Candi ini didedikasikan untuk Trimurti, yaitu Brahma (pencipta), Wisnu (pemelihara), dan Siwa (perusak).
+            Keindahan arsitektur dan reliefnya menjadikan Prambanan sebagai salah satu situs warisan dunia.
+        </p>
+    </div>
+
+    <!-- GAMBAR -->
+    <div class="card">
+        <h2>Galeri</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Candi_Prambanan_Yogyakarta.jpg">
+    </div>
+
+    <!-- FAKTA -->
+    <div class="card">
+        <h2>Fakta Menarik</h2>
+        <ul>
+            <li>Termasuk Situs Warisan Dunia UNESCO</li>
+            <li>Dibangun pada abad ke-9</li>
+            <li>Memiliki lebih dari 200 candi</li>
+            <li>Relief menceritakan kisah Ramayana</li>
+        </ul>
+    </div>
+
+    <!-- TOMBOL -->
+    <div class="card">
+        <h2>Kunjungi Sekarang</h2>
+        <p>Klik tombol di bawah untuk kembali ke halaman utama.</p>
+        <button class="btn" onclick="window.location.href='index.html'">
+            ⬅️ Kembali ke Home
+        </button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Explore Jogja</p>
+</footer>
+
+</body>
+</html>

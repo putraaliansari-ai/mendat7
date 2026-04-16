@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malioboro - Explore Jogja</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f9ff;
+        }
+
+        /* HEADER */
+        header {
+            background: #0288d1;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* NAV */
+        nav {
+            background: #01579b;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* HERO */
+        .hero {
+            background: url('https://upload.wikimedia.org/wikipedia/commons/7/7e/Malioboro_Yogyakarta.jpg') no-repeat center;
+            background-size: cover;
+            height: 350px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 35px;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        /* CONTENT */
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* GALLERY */
+        .gallery {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .gallery img {
+            width: 32%;
+            border-radius: 10px;
+        }
+
+        /* BUTTON */
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #0288d1;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #01579b;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #01579b;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Malioboro</h1>
+    <p>Ikon Wisata Terkenal di Yogyakarta</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="wisata.html">Wisata</a>
+</nav>
+
+<div class="hero">
+    <h2>Selamat Datang di Malioboro</h2>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Tentang Malioboro</h2>
+        <p>
+            Malioboro adalah salah satu jalan paling terkenal di Yogyakarta. 
+            Tempat ini menjadi pusat wisata, belanja, dan kuliner yang selalu ramai oleh wisatawan.
+            Di sini kamu bisa menemukan berbagai oleh-oleh, kerajinan, hingga makanan khas Jogja.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Galeri Malioboro</h2>
+        <div class="gallery">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Malioboro_Yogyakarta.jpg">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Malioboro_night.jpg">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Malioboro_street.jpg">
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Aktivitas Menarik</h2>
+        <ul>
+            <li>Belanja oleh-oleh khas Jogja</li>
+            <li>Menikmati kuliner angkringan</li>
+            <li>Foto-foto di jalan Malioboro</li>
+            <li>Menikmati suasana malam yang indah</li>
+        </ul>
+
+        <a href="index.html" class="btn">⬅ Kembali ke Home</a>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Explore Jogja</p>
+</footer>
+
+</body>
+</html>

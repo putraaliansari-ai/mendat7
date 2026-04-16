@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US"><head><!-- Created by Artisteer v4.3.0.60858 -->
+    <meta charset="utf-8">
+     <title>Mengenal Budaya Indonesia</title>
+    <meta name="viewport" content="initial-scale = 1.0, maximum-scale = 1.0, user-scalable = no, width = device-width">
+    <meta name="author" content="SMPN 1 SEMARAPURA" />
+    <meta name="description" content="Mengenal Budaya Indonesia.
+Seperti yang kalian tau kalau Indonesia itu mempunyai banyak sekali pulau. Nah pasti disetiap pulau/daerah memiliki budayan..."/>
+	<meta property="og:title" content="Mengenal Budaya Indonesia">
+    <meta property="og:description" content="Mengenal Budaya Indonesia.
+Seperti yang kalian tau kalau Indonesia itu mempunyai banyak sekali pulau. Nah pasti disetiap pulau/daerah memiliki budayan...">
+    <meta property="og:image" content="http://smpn1-semarapura.sch.id/images/artikel/gb29.jpg">
+    <!--[if lt IE 9]><script src="https://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+    <link rel="stylesheet" href="../theme/smpn1-semarapura/style.css" media="screen">
+    <!--[if lte IE 7]><link rel="stylesheet" href="../theme/smpn1-semarapura/style.ie7.css" media="screen" /><![endif]-->
+    <link rel="stylesheet" href="../theme/smpn1-semarapura/style.responsive.css" media="all">
+    
+    <link rel="icon" type="image/jpeg" href="/images/jpeg-favicon.jpg" />
+    <link rel="stylesheet" href="../include/plugins/bxslider/jquery.bxslider.css">
+    <link rel="stylesheet" href="../include/css/add.css">
+    <script src="../theme/smpn1-semarapura/jquery.js"></script>
+    <script src="../theme/smpn1-semarapura/script.js"></script>
+    <script src="../theme/smpn1-semarapura/script.responsive.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js"></script>
+    <script src="../include/plugins/bxslider/plugins/jquery.easing.1.3.js"></script>
+    <script src="../include/plugins/bxslider/plugins/jquery.fitvids.js"></script>
+    <script src="../include/plugins/bxslider/jquery.bxslider.min.js"></script>
+   
+
+<style>.art-content .art-postcontent-0 .layout-item-0 { padding-right: 10px;padding-left: 10px;  }
+.ie7 .art-post .art-layout-cell {border:none !important; padding:0 !important; }
+.ie6 .art-post .art-layout-cell {border:none !important; padding:0 !important; }
+</style>
+<!-- script tambahan -->
+<style type="text/css">
+ #calendar_tooltip
+ {
+  position: absolute;
+  width: 130px;
+  border: 1px solid #FFFFFF;
+  padding: 7px;
+  background-color: #CCCCCC;
+  visibility: hidden;
+  z-index: 100;
+  filter: progid:DXImageTransform.Microsoft.Shadow(color=gray,direction=135);
+  font-size: 10px;
+  color: #000000;
+  font-family: MS Sans Serif, Tahoma, sans-serif;
+ }
+ .flashclass { /*sample CSS class added to image slideshow container*/
+width: 196px; /*a width should be defined for transition to work*/
+border: 0;
+padding: 2px;
+}
+.flashclass img{
+width:196px;
+}
+
+.highlight { 
+background-color: #DEDEDE; 
+}
+.normal { 
+}
+
+</style>
+
+<script type="text/javascript">
+var behavior="TD"
+var ns6=document.getElementById&&!document.all
+var ie=document.all
+function changeto(e,color)
+{
+ source=ie? event.srcElement : e.target
+ if(source.tagName=="TABLE")
+ return
+ while(source.tagName!=behavior && source.tagName!="HTML")
+ source=ns6? source.parentNode : source.parentElement
+ if(source.style.backgroundColor!=color&&source.id!="ignore")
+ source.style.backgroundColor=color
+}
+function contains_ns6(master, slave) 
+{
+ while (slave.parentNode)
+ if ((slave = slave.parentNode) == master)
+ return true;
+ return false;
+}
+function changeback(e,originalcolor)
+{
+ if (ie&&(event.fromElement.contains(event.toElement)||source.contains(event.toElement)||source.id=="ignore")||source.tagName=="TABLE")
+ return
+ else if (ns6&&(contains_ns6(source, e.relatedTarget)||source.id=="ignore"))
+ return
+ if (ie&&event.toElement!=source||ns6&&e.relatedTarget!=source)
+ source.style.backgroundColor=originalcolor
+}
+function detailagen(mn)
+{
+window.open('../procs/agenda.php?kode='+mn,'Cek','width=300,height=90,resizable=no,scrollbars=no'); 
+
+}
+function daftar()
+{
+
+window.open('../users/daftar.php','Daftar Member'); 
+
+}
+
+</script>
+
+</head>
+<body>
+<div id="art-main">
+    <div class="art-sheet clearfix">
+      <header class="art-header">
+       <script type='text/javascript'>
+        $(document).ready(function(){
+        $('#bxslider0').bxSlider({
+             auto: true,
+             adaptiveHeight: true,
+             mode: 'fade',
+             easing: 'easeOutBounce',
+             controls: false,
+             pager: false
+             
+          });
+          });
+	</script>           
+
+        <ul id='bxslider0'>
+             
+                            <li>
+                               <img src='../images/banneratas/gbanner8.jpg' alt='25D'>
+                            </li>
+
+                            <li>
+                               <img src='../images/banneratas/gbanner6.jpg' alt='25B'>
+                            </li>
+
+                            <li>
+                               <img src='../images/banneratas/gbanner5.jpg' alt='25A'>
+                            </li>
+
+                            <li>
+                               <img src='../images/banneratas/gbanner7.jpg' alt='25C'>
+                            </li>
+
+        </ul> <!-- atas konten-->
+      </header>
+      <nav class="art-nav">
+       <ul class="art-hmenu"><li><a href="index.php" target="_self" ><span class="t">Home</span></a><ul></ul></li><li><a href="profil.php" target="_self" ><span class="t">Profil</span></a><ul><li><a href='profil.php?id=profil&kode=11&profil=Visi dan Misi' target='_self' >Visi dan Misi</a><ul></ul></li><li><a href='profil.php?id=profil&kode=12&profil=Sejarah Singkat' target='_self' >Sejarah Singkat</a><ul></ul></li><li><a href='?id=profil&kode=54&profil=Sarana dan Prasarana' target='_self' >Sarana dan Prasarana</a><ul></ul></li><li><a href='profil.php?id=profil&kode=15&profil=Struktur Organisasi' target='_self' >Struktur Organisasi</a><ul></ul></li><li><a href='profil.php?id=profil&kode=14&profil=Kepala Sekolah' target='_self' >Kepala Sekolah</a><ul></ul></li><li><a href='profil.php?id=profil&kode=18&profil=Kemitraan' target='_self' >Kemitraan</a><ul></ul></li><li><a href='profil.php?id=profil&kode=13&profil=Program Kerja' target='_self' >Program Kerja</a><ul></ul></li><li><a href='profil.php?id=profil&kode=19&profil=Kondisi Siswa' target='_self' >Kondisi Siswa</a><ul></ul></li><li><a href='profil.php?id=profil&kode=22&profil=Komite Sekolah' target='_self' >Komite Sekolah</a><ul></ul></li><li><a href='profil.php?id=profil&kode=16&profil=Prestasi' target='_self' >Prestasi</a><ul></ul></li></ul></li><li><a href="guru.php" target="_self" ><span class="t">Guru</span></a><ul><li><a href='guru.php?id=dbguru' target='_self' >Direktori Guru</a><ul></ul></li><li><a href='guru.php?id=silabus' target='_self' >Silabus</a><ul></ul></li><li><a href='guru.php?id=materi' target='_self' >Materi Ajar</a><ul></ul></li><li><a href='guru.php?id=soal' target='_self' >Materi Uji</a><ul></ul></li><li><a href='guru.php?id=profil&kode=23&profil=Prestasi Guru' target='_self' >Prestasi Guru</a><ul></ul></li><li><a href='guru.php?id=profil&kode=20&profil=Kalender Akademik' target='_self' >Kalender Akademik</a><ul></ul></li></ul></li><li><a href="siswa.php" target="_self" ><span class="t">Siswa</span></a><ul><li><a href='siswa.php?id=prestasi' target='_self' >Prestasi Siswa</a><ul></ul></li><li><a href='siswa.php?id=profil&kode=25&profil=Ektrakurikuler' target='_self' >Ektrakurikuler</a><ul></ul></li><li><a href='siswa.php?id=profil&kode=21&profil=OSIS' target='_self' >OSIS</a><ul></ul></li><li><a href='siswa.php?id=profil&kode=24&profil=Beasiswa' target='_self' >Beasiswa</a><ul></ul></li></ul></li><li><a href="alumni.php" target="_self" ><span class="t">Alumni</span></a><ul><li><a href='alumni.php?id=data' target='_self' >Direktori Alumni</a><ul></ul></li><li><a href='alumni.php?id=info' target='_self' >Info Alumni</a><ul></ul></li></ul></li><li><a href="#" target="_self"><span class="t">Fitur</span></a><ul><li><a href='index.php?id=dafblog' target='_self' >Daftar Blog</a><ul></ul></li><li><a href='index.php?id=link' target='_self' >Link</a><ul></ul></li><li><a href='index.php?id=agenda' target='_self' >Agenda</a><ul></ul></li><li><a href='index.php?id=project' target='_self' >Opini</a><ul></ul></li></ul></li><li><a href="#" target="_self" ><span class="t">Galeri</span></a><ul><li><a href='index.php?id=video' target='_self' >Galeri Video</a><ul></ul></li><li><a href='index.php?id=album' target='_self' >Galeri Photo</a><ul></ul></li></ul></li><li><a href="index.php?id=berita" target="_self" ><span class="t">Berita</span></a><ul></ul></li><li><a href="index.php?id=artikel" target="_self" ><span class="t">Artikel</span></a><ul></ul></li><li><a href="index.php?id=info" target="_self" ><span class="t">Info Sekolah</span></a><ul></ul></li><li><a href="index.php?id=buku" target="_self" ><span class="t">Buku Tamu</span></a><ul></ul></li><li><a href="http://mail.smpn1-semarapura.sch.id" target="_blank" ><span class="t">Webmail</span></a><ul></ul></li><li><a href="http://s.id/spensapura" target="_self" ><span class="t">Padats</span></a><ul></ul></li><li><a href="https://forms.gle/2mNmce7BpUb5w3RZ9" target="_self" ><span class="t">Legalisir Ijazah</span></a><ul></ul></li><li><a href="https://drive.google.com/drive/folders/1IGwU8xplQCRItoIKxo6qVROXpxvEN2_h?usp=drive_link" target="_self" ><span class="t">Program Sekolah</span></a><ul></ul></li><li><a href="https://perpuskita.id/50102355" target="_self" ><span class="t">Perpus Kita</span></a><ul></ul></li><li><a href="https://sites.google.com/guru.smp.belajar.id/klinik-konseling?usp=sharing" target="_self" ><span class="t">KLINSING</span></a><ul></ul></li><li><a href="https://portal.pijarsekolah.id/smpn1semarapura" target="_self" ><span class="t">Pijar</span></a><ul></ul></li><li><a href="https://docs.google.com/spreadsheets/d/1xLlpaFzU8xesM_NUTmgYbamIhMOe6F_TgUq9jL-n0LY/edit?gid=1914564" target="_self" ><span class="t">Discipline Log</span></a><ul></ul></li><li><a href="https://drive.google.com/drive/folders/1ncoFYXoyDbp6c48AvwqUX1dSEqe3e8Rz?usp=drive_link" target="_self" ><span class="t">BOSP</span></a><ul></ul></li><li><a href="https://sites.google.com/guru.smp.belajar.id/lascarya/home" target="_self" ><span class="t">LASCARYA</span></a><ul></ul></li></ul><!-- menu konten-->  
+      </nav>
+<div class="art-layout-wrapper">
+<div class="art-block"> <marquee behavior="scroll" direction="left" height="15" scrollamount="4" width="100%"><h3>Selamat Datang di Website SMPN 1 SEMARAPURA   VISI:  Bersama Membangun Insan Sucita Subudhi (Santun, Cerdas, Inovatif, Tanggung jawab, Sehat, Unggul, Berbudaya dan Berbudhi luhur) berlandaskan Konsep Tri Hita Karana.  Terima Kasih Kunjungannya</h3></marquee></div>
+                <div class="art-content-layout">
+                    <div class="art-content-layout-row">
+                        <div class="art-layout-cell art-sidebar1">
+						  <!-- multibahasa-->
+						<div class="art-block clearfix">
+        <div class="art-blockheader">
+            <h3 class="t">Pencarian</h3>
+        </div>
+        <div class="art-blockcontent"><div><form action='index.php' method='post' ><table><tr><td><input type='text' name='query' size='17' /></td><td>
+<input type='submit' value='Cari' class='art-button'  /></td></tr><input type='hidden' value='cari' name='id'  /></table></form></div>
+</div>
+</div><div class="art-block clearfix">
+        <div class="art-blockheader">
+            <h3 class="t">Kontak Kami</h3>
+        </div>
+        <div class="art-blockcontent"><div><p style='text-align: center;'><img width='60' height='60' alt='' src='../images/50102355.jpg'><br></p><p style='text-align: center;'><strong>SMPN 1 SEMARAPURA</strong></p><p style='text-align: center;'>NPSN : <a href='http://referensi.data.kemdikbud.go.id/tabs.php?npsn=50102355' target='_blank'>50102355</a></p><p style='text-align: center;'>Klungkung Bali</p><hr><p style='text-align: center;'><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="acc5c2cac3ecdfc1dcc29d81dfc9c1cddecddcd9decd82dfcfc482c5c8">[email&#160;protected]</a></p><p style='text-align: center;'>TLP : 036621072</p><br><p style='text-align: center;'></a>&nbsp;&nbsp;<a href='https://www.facebook.com/smpn1semarapura/' target='_blank' class='art-facebook-tag-icon' style='line-height: 32px;'></a>&nbsp;&nbsp;<a href='https://twitter.com/ospensapura?t=Zs7oiqc-Hkn076K6Cpx28Q&s=09' target='_blank' class='art-twitter-tag-icon' style='line-height: 32px;'></a>&nbsp;&nbsp;<a href='https://www.youtube.com/channel/UCJ7xnz-MSrqyR8W1lrClqCw' target='_blank' class='art-youtube-tag-icon' style='line-height: 32px;'></a>&nbsp;&nbsp;<a href='https://instagram.com/spensapura_?igshid=YmMyMTA2M2Y=' target='_blank' class='art-ig-tag-icon' style='line-height: 32px;'></a>&nbsp;&nbsp;<a href='' target='_blank' class='art-gplus-tag-icon' style='line-height: 32px;'></a></p></div>
+</div>
+</div><div class="art-block clearfix">
+        <div class="art-blockheader">
+            <h3 class="t">Banner</h3>
+        </div>
+        <div class="art-blockcontent"><div><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js" defer></script><script type='text/javascript'>
+        $(document).ready(function(){
+        $('#bxslider11').bxSlider({
+             auto:true,
+             mode: 'horizontal',
+adaptiveHeight: true,
+pager:false,
+controls:false
+
+          });
+       });
+	</script><ul id='bxslider11'>
+      
+                            <li style='list-style-type: none;'>
+                             <a href='../procs/visit.php?id=3' target='_blank' ><img src='../images/banner/bn3.jpg' width='210' height='60'></a>
+                            </li>
+                            <li style='list-style-type: none;'>
+                             <a href='../procs/visit.php?id=5' target='_blank' ><img src='../images/banner/bn5.jpg' width='210' height='60'></a>
+                            </li>     
+      </ul> </div>
+</div>
+</div><div class="art-block clearfix">
+        <div class="art-blockheader">
+            <h3 class="t">Jajak Pendapat</h3>
+        </div>
+        <div class="art-blockcontent"><div><FORM action='index.php' method='post' >
+					Bagaimana pendapat anda mengenai web sekolah kami ?
+		   			<br>
+		     	<table border=0 cellspacing=0 width='100%' ><tr>
+						<td>
+							<FONT class='ari13' >Sangat bagus</font>
+						</td>
+						<TD>
+							<input type=hidden name='file' value=><input type=hidden name=am_id value=1>
+							<input type=hidden name=lt_id value=><input type=hidden name=t_id value=>
+							<INPUT TYPE=radio name='guest' value=1>
+						</TD>
+					</TR><tr>
+						<td>
+							<FONT class='ari13' >Bagus</font>
+						</td>
+						<TD>
+							<input type=hidden name='file' value=><input type=hidden name=am_id value=1>
+							<input type=hidden name=lt_id value=><input type=hidden name=t_id value=>
+							<INPUT TYPE=radio name='guest' value=2>
+						</TD>
+					</TR><tr>
+						<td>
+							<FONT class='ari13' >Kurang Bagus</font>
+						</td>
+						<TD>
+							<input type=hidden name='file' value=><input type=hidden name=am_id value=1>
+							<input type=hidden name=lt_id value=><input type=hidden name=t_id value=>
+							<INPUT TYPE=radio name='guest' value=3>
+						</TD>
+					</TR></table>
+						<input  type=hidden name='id' value='tam_vot'> <input class='art-button' type=submit name=Submit value='Pilih'> &nbsp;
+						<a href='../index.php?id=lih_voting&kd=1'  class='art-button' >Lihat</a>
+		    	</form>  	</div>
+</div>
+</div><div class="art-block clearfix">
+        <div class="art-blockheader">
+            <h3 class="t">Statistik</h3>
+        </div>
+        <div class="art-blockcontent"><div><br />
+        <table>
+        <tr><td class='news-title'><img src='../images/9.gif' width='17' height='14' > Total Hits </td><td class='news-title'> : 271041 </td></tr>
+        <tr><td class='news-title'><img src='../images/9.gif' width='17' height='14' > Pengunjung </td><td class='news-title'> : 101894 </td></tr>
+        <tr><td class='news-title'><img src='../images/8.gif' width='17' height='14' > Hari ini </td><td class='news-title'> : 68 </td></tr>
+        <tr><td class='news-title'><img src='../images/9.gif' width='17' height='14' > Hits hari ini </td><td class='news-title'> : 105 </td></tr>
+        <tr><td class='news-title'><img src='../images/10.gif' width='17' height='14' > Member Online </td><td class='news-title'> : 0 </td></tr>
+        <tr><td class='news-title'><img src='../images/10.gif' width='17' height='14' > IP</td><td class='news-title'> : 180.254.98.123</td></tr>
+        <tr><td class='news-title'><img src='../images/10.gif' width='17' height='14' > Proxy</td><td class='news-title'> :  - </td></tr>
+        <tr><td class='news-title'><img src='../images/10.gif' width='17' height='14' > Browser</td><td class='news-title'> : Safari</td></tr>
+        </table></div>
+</div>
+</div><div class="art-block clearfix">
+        <div class="art-blockheader">
+            <h3 class="t">Status Member</h3>
+        </div>
+        <div class="art-blockcontent"><div><script type='text/javascript'>
+        $(document).ready(function(){
+        $('#bxslider4').bxSlider({
+             auto:true,
+             mode: 'vertical',
+             slideWidth: 200,
+             minSlides: 2,
+             slideMargin: 5,
+             pager: false,
+             controls: false
+          });
+       });
+	</script></div>
+</div>
+</div> <!-- kiri konten-->
+                         </div>
+						 
+                    		   <div class="art-layout-cell art-content" style="width:75%">
+						<article class="art-post art-article">
+                                <div class="art-postmetadataheader">
+                                        <h2 class="art-postheader"><span class="art-postheadericon">Artikel</span></h2>
+                                    </div>
+                                    <div class="art-postcontent art-postcontent-0 clearfix">
+				<div class="art-content-layout">
+    <div class="art-content-layout-row"><h3><center>Mengenal Budaya Indonesia</center></h3><br>
+	<div class='art-postheadericons art-metadata-icons'>
+                    <span class='art-postdateicon'>10-09-2022 09:32</span>
+                     | <span class='art-postauthoricon'>Srivana D. & Anindya M.</span>
+                     | <span class=''>Dibaca: 6382 kali</span>
+                     </div>
+	<hr style='border: dashed 1px;'> <p><center><img class='art-lightbox' src='../images/artikel/gb29.jpg' align='top' hspace='5' width='600' height='300' id='gambar' ></center></p><br><p><p style="text-align: center;"><strong>Mengenal Budaya Indonesia.</strong></p>
+<p>Seperti yang kalian tau kalau Indonesia itu mempunyai banyak sekali pulau. Nah pasti disetiap pulau/daerah memiliki budayanya sendiri yang sampai sekarang masih tetap dilestarikan oleh masyarakat setempat. Pulau/daerah tersebut tentunya memiliki ciri khasnya masing-masing. Maka dari itu ayo kita sama-sama Mengenal Budaya-Budaya Yang ada di Indonesia.</p>
+<ol>
+<li><strong>Bahasa Daerah</strong></li>
+</ol>
+<p>Di Indonesia itu bukan Cuma ada Bahasa Indonesia aja loh masih ada banyak lagi Bahasa yang ada di Indonesia, yaitu Bahasa daerah. Contohnya ada Bahasa Bali, Bahasa Sunda, Bahasa Jawa, Bahasa Melayu, dan masih banyak lagi. Sampai sekarang pun Bahasa-bahasa daerah tersebut masih banyak dipergunakan sebagai alat komunikasi.</p>
+<p>&nbsp;</p>
+<ol start="2">
+<li><strong>Rumah Adat Daerah</strong></li>
+</ol>
+<p>Setiap daerah pasti memiliki rumah adatnya masing-masing. Rumah-rumah ini umumnya dibangun dengan menyesuaikan keadaan alam di wilayah tersebut. Rumah adat pasti mempunyai keunikan atau ciri khas tergantung daerah masing-masing.</p>
+<p>&nbsp;</p>
+<p>Contohnya seperti rumah adat Bali, yaitu Rumah Gapura Candi Bentar. Rumah adat Provinsi Bali ini terdiri dari dua bagian, yaitu rumah huniannya dan juga Gapura Candi Bentar. Arah bangunan, letak, dimensi pekarangan, dan beberapa aspek lainnya, harus mengikuti aturan khususnya yang berlaku sesuai aturan agama. Hal inilah yang menjadi keunikan Rumah adat ini.</p>
+<p>&nbsp;</p>
+<ol start="3">
+<li><strong>Pakaian Adat Daerah</strong></li>
+</ol>
+<p>Pakaian adat merupakan salah satu identitas jati diri dari sebuah daerah. Biasanya pakaian adat dikenakan pada saat upacara adat atau acara-acara tertentu.</p>
+<p>&nbsp;</p>
+<p>Salah satu contohnya adalah, Pakaian Adat Ulee Balang Dari Nanggroe Aceh Darussalam. Baju tradisional yang dipakai oleh laki-laki dikenal dengan baju Linto Baro, Sedangkan baju perempuan dikenal sebagai Daro Baro. Pakaian daerah ini biasanya dipakai oleh para bangsawan kerajaan.</p>
+<p>&nbsp;</p>
+<ol start="4">
+<li><strong>Tradisi Daerah</strong></li>
+</ol>
+<p>Kalian tahu tidak kalau Indonesia merupakan negara yang kaya akan tradisi daerah. Tradisi-tradisi ini masih dan harus dijaga serta dilestarikan hingga sekarang dan seterusnya.</p>
+<p>&nbsp;</p>
+<p>Salah satunya adalah, Tradisi Gigi runcing Suku Mentawai dari Kalimantan. Tradisi ini bertujuan untuk meruncingkan gigi karena diyakini akan menambah kecantikan para wanita di daerah tersebut.</p>
+<p>&nbsp;</p>
+<ol start="5">
+<li><strong>Kesenian Daerah</strong></li>
+</ol>
+<p>Kesenian daerah merupakan bagian dari budaya dan sarana yang digunakan untuk mengekspresikan keindahan suatu daerah atau keunikan daerah.</p>
+<p>&nbsp;</p>
+<p>Contohnya adalah, kesenian tradisional yang ada di Provinsi Banten yang menampilkan atraksi kekebalan tubuh manusia dari berbagai macam benda berbahaya. Kesenian daerah ini disebut dengan Debus. Lalu ada kain Batik. Batik adalah kain khas Indonesia bergambar yang pembuatannya secara khusus dengan menuliskan atau menerakan malam pada kain itu. Kain batik juga telah diakui UNESCO sebagai salah satu warisan budaya dunia.</p>
+<p>&nbsp;</p>
+<p>Nah! Banyak banget kan warisan budaya Indonesia yang ada sampai sekarang ini. Kita sebagai generasi penerus bangsa sepatutnya berbangga diri akan banyaknya kekayaan budaya Indonesia. Maka dari itu ayo kita bersama-sama melestarikan kebudayaan Indonesia. Karena kalau bukan kita, siapa lagi?</p>
+<p>&nbsp;</p>
+<p><strong>&nbsp;</strong></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p></p><br><br><br><b>Share This Post To :</b><br>
+	<!-- AddThis Button BEGIN -->
+<div class='addthis_toolbox addthis_default_style '>
+<a class='addthis_button_facebook_like' fb:like:layout='button_count'></a>
+<a class='addthis_button_tweet' tw:count='vertikal'></a>
+<a class='addthis_button_google_plusone g:plusone:size='tall'></a>
+<a class='addthis_button_preferred_rank addthis_button_preferred_1'></a>
+<a class='addthis_button_email'></a>
+</div>
+<script type='text/javascript' src='//s7.addthis.com/js/300/addthis_widget.js#pubid=xa-50dcffd56bd96392'></script>
+<!-- AddThis Button END -->
+	
+		<br><a href='index.php?id=artikel&kode=29' >Kembali ke Atas</a><hr><br>
+	<h3 class='t'>Artikel Lainnya :</h3><br><ul><li><a href='index.php?id=artikel&kode=30'  >OSIS Sekbid 4 Masa Bakti 2022/2023</a></li><li><a href='index.php?id=artikel&kode=28'  >Menggapai mimpi</a></li><li><a href='index.php?id=artikel&kode=27'  >OSIS SEKBID 2 SMPN 1 SEMARAPURA</a></li><li><a href='index.php?id=artikel&kode=26'  >HIV AIDS</a></li><li><a href='index.php?id=artikel&kode=25'  >Kewirausahaan dan Wirausaha</a></li></ul><br><hr><br>&nbsp;&nbsp;&nbsp;<a href='index.php?id=artikel&kode=29' >Kembali ke Atas</a><br><br>    </div>
+</div>
+
+</div>
+                                
+                
+
+</article>
+</div> <!-- tengah konten-->
+                       
+                    </div>
+                </div>
+				
+				
+            </div>
+			
+<footer class="art-footer">
+<a title="RSS" class="art-rss-tag-icon" style="position:absolute;bottom:25px;left:6px" href="http://smpn1-semarapura.sch.id/rss"></a><div style="position:relative;padding-left:10px;padding-right:10px"><p><a href="http://smpn1-semarapura.sch.id">Home</a> | <a href="http://smpn1-semarapura.sch.id/index.php?id=profil&kode=27&profil=Kontak Sekolah">Kontak Sekolah</a> | <a href="http://smpn1-semarapura.sch.id/index.php?id=info">Info Sekolah</a></p>
+<p>Copyright &copy; 2020. <a href="http://smpn1-semarapura.sch.id" >SMPN 1 SEMARAPURA</a><br> 
+	Website engine's code is copyright &copy; 2020 Tim Balitbang Kemdikbud versi 170317 <br/>Best viewed in Mozilla Firefox 1024 x 768 resolution.</p></div>
+</footer>
+
+    </div>
+    <p class="art-page-footer">
+ 
+    </p>
+</div>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"0193453e486945838d81cd9c1a7dbb56","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body></html>
